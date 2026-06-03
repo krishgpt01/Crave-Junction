@@ -1,0 +1,158 @@
+:root{
+	--bg:#f7f7f8;
+	--card:#ffffff;
+	--muted:#6b7280;
+	--accent:#575454;
+	--radius:10px;
+}
+
+body{
+	font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+	background:var(--bg);
+	color:#111827;
+}
+
+.location-hero{
+	padding:48px 20px;
+}
+
+.hero-banner{
+	background-image:linear-gradient(rgba(12,18,26,0.45), rgba(12,18,26,0.18)), url('../assets/images/location_hero.jpg');
+	background-size:cover;
+	background-position:center;
+	height:220px;
+	display:flex;
+	align-items:center;
+	color: #fff;
+}
+
+.hero-inner{
+	padding:28px 20px;
+}
+
+.hero-inner h1{
+	margin:0;
+	font-size:34px;
+	letter-spacing:0.2px;
+}
+
+.hero-sub{ color:rgba(255,255,255,0.9); margin-top:6px; font-weight:500 }
+
+.container{
+	max-width:1100px;
+	margin:0 auto;
+}
+
+.location-card{
+	display:grid;
+	grid-template-columns: 1fr 420px; /* left details take remaining space, map fixed square column */
+	gap:28px;
+	background:var(--card);
+	border-radius:var(--radius);
+	box-shadow:0 10px 30px rgba(16,24,40,0.08);
+	overflow:hidden;
+	min-height:0;
+}
+
+.location-info{
+	padding:36px 42px;
+}
+
+.status{ display:inline-block; margin-left:12px; padding:6px 10px; border-radius:999px; font-size:13px; vertical-align:middle }
+.status.open{ background:linear-gradient(90deg,#10b981,#06b6d4); color:#fff; box-shadow:0 6px 18px rgba(6,182,212,0.12) }
+
+.thumb-wrap img{ width:100%; height:180px; object-fit:cover; border-radius:10px; margin-bottom:14px; display:block }
+
+.info-block{ background:linear-gradient(180deg,#ffffff,#fbfdff); padding:14px; border-radius:10px; box-shadow:0 6px 18px rgba(16,24,40,0.04); margin-bottom:14px }
+.info-block .muted{ color:var(--muted); margin:0 0 6px 0 }
+.info-block .strong{ font-weight:700; color:#0f1724; margin:0 0 8px 0 }
+
+.directions{ display:inline-block; margin-top:6px; color:#fff; background:#e63946; padding:8px 12px; border-radius:8px; text-decoration:none; font-weight:700 }
+.directions:hover{ background:#edced1; transform:translateY(-2px); transition:all .18s ease }
+
+.hours-list{ list-style:none; padding:0; margin:6px 0 0 0 }
+.hours-list li{ display:flex; justify-content:space-between; padding:8px 10px; border-radius:8px; margin-bottom:8px; background:linear-gradient(180deg,#f8fafc,#ffffff); align-items:center }
+.hours-list .day{ color:#0f1724; font-weight:600 }
+.hours-list .time{ color:var(--muted); font-weight:500 }
+
+.contact a{ color:var(--accent); text-decoration:none }
+
+
+.location-info h2{
+	margin:0 0 6px 0;
+	font-size:30px;
+	color:#0f1724;
+}
+
+.tagline{
+	color:var(--muted);
+	margin:0 0 18px 0;
+	font-weight:500;
+}
+
+.location-info h3{
+	margin:18px 0 8px 0;
+	font-size:16px;
+}
+
+.address p{ margin:6px 0 8px 0; color:#111827 }
+
+.directions{
+	display:inline-block;
+	margin-top:10px;
+	color:#fff;
+	background:#a5a1a1;
+	padding:8px 12px;
+	border-radius:8px;
+	text-decoration:none;
+	font-weight:700;
+	box-shadow:0 6px 18px rgba(230,57,70,0.12);
+}
+
+.directions:hover{ transform:translateY(-2px); transition:transform .18s ease }
+
+.hours table{
+	width:100%;
+	border-collapse:collapse;
+	margin-top:8px;
+}
+
+.hours td{
+	padding:8px 0;
+	color:var(--muted);
+	font-weight:500;
+}
+
+.hours td:first-child{ color:#111827; }
+
+.contact p{ margin:6px 0; color:var(--muted) }
+
+.location-map{
+	background:linear-gradient(180deg, #f6f7f9 0%, #ffffff 100%);
+	position:relative;
+	border-left:1px solid rgba(16,24,40,0.04);
+	aspect-ratio:1 / 1; /* keep the map square */
+	width:100%;
+	max-height:720px;
+}
+
+.location-map iframe{
+	position:absolute; inset:0; width:100%; height:100%; display:block; border:0;
+}
+
+/* small touches */
+.location-info h3{ display:flex; align-items:center; gap:8px }
+.location-info h3 i{ font-size:14px }
+
+/* Narrow screens */
+@media (max-width:900px){
+	.hero-banner{ height:180px }
+	.hero-inner h1{ font-size:26px }
+	.location-card{ grid-template-columns: 1fr }
+	.location-map{ aspect-ratio:16 / 9; width:100%; max-height:420px }
+	.location-info{ padding:22px }
+}
+
+/* Small refinements */
+.location-info a{ color:var(--accent) }
+.location-info i{ margin-right:8px; color:var(--accent) }

@@ -1,0 +1,683 @@
+/* ===================================
+   MENU PAGE - LUXURY STYLING
+   Professional Light Theme Restaurant
+   =================================== */
+
+:root {
+    --primary-bg: #f8fafc;
+    --secondary-bg: #ffffff;
+    --accent-color: #2563eb;
+    --dark-text: #0f172a;
+    --light-text: #475569;
+    --border-color: #e2e8f0;
+    --gold-accent: #b8860b;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark-text);
+    background-color: var(--primary-bg);
+    line-height: 1.6;
+}
+
+main {
+    width: min(90%, 1180px);
+    margin: 0 auto;
+    padding-bottom: 40px;
+}
+
+/* ===================================
+   HERO SECTION
+   =================================== */
+
+.menu-hero {
+    position: relative;
+    height: 500px;
+    border-radius: 14px;
+    overflow: hidden;
+    margin: 40px 0;
+    box-shadow: var(--shadow-lg);
+}
+
+.menu-hero .hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.menu-hero .hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(15, 23, 42, 0.7), rgba(37, 99, 235, 0.5));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.menu-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 10px;
+    letter-spacing: -1px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.menu-hero p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    font-style: italic;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    letter-spacing: 0.5px;
+}
+
+/* ===================================
+   MENU INTRO SECTION
+   =================================== */
+
+.menu-intro {
+    background: var(--secondary-bg);
+    padding: 50px;
+    border-radius: 14px;
+    text-align: center;
+    margin-bottom: 50px;
+    box-shadow: var(--shadow-md);
+    border-top: 4px solid var(--accent-color);
+}
+
+.menu-intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: var(--dark-text);
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.menu-intro p {
+    font-family: 'Lora', serif;
+    font-size: 1.1rem;
+    color: var(--light-text);
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+/* ===================================
+   CHEF'S SPECIALS SECTION
+   =================================== */
+
+.chef-specials {
+    margin-bottom: 60px;
+}
+
+.specials-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.specials-header h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: var(--dark-text);
+    margin-bottom: 10px;
+    font-weight: 800;
+}
+
+.specials-header p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    color: var(--accent-color);
+    font-style: italic;
+}
+
+.specials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.special-card {
+    background: var(--secondary-bg);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.special-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.special-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.special-card h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    color: var(--dark-text);
+    padding: 20px 15px 5px;
+    font-weight: 600;
+}
+
+.special-card .price {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: var(--accent-color);
+    padding: 5px 15px 20px;
+    font-weight: 700;
+}
+
+/* ===================================
+   MENU CATEGORIES SECTION
+   =================================== */
+
+.menu-category {
+    margin-bottom: 70px;
+    background: var(--secondary-bg);
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: var(--shadow-md);
+}
+
+.category-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.category-header.reverse {
+    grid-template-columns: 1fr 1fr;
+    direction: rtl;
+}
+
+.category-header.reverse .header-content {
+    direction: ltr;
+}
+
+.category-header img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: var(--shadow-md);
+}
+
+.header-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: var(--dark-text);
+    margin-bottom: 10px;
+    font-weight: 800;
+}
+
+.header-content p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    color: var(--accent-color);
+    font-style: italic;
+}
+
+.menu-items {
+    display: grid;
+    gap: 20px;
+}
+
+.menu-item {
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 15px;
+    transition: padding 0.3s ease;
+}
+
+.menu-item:last-child {
+    border-bottom: none;
+}
+
+.menu-item:hover {
+    padding-left: 10px;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 20px;
+}
+
+.menu-item h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    color: var(--dark-text);
+    font-weight: 600;
+    flex: 1;
+}
+
+.menu-item .price {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: var(--accent-color);
+    font-weight: 700;
+    white-space: nowrap;
+    padding-left: 15px;
+    border-left: 2px solid var(--accent-color);
+}
+
+/* ===================================
+   CTA SECTION
+   =================================== */
+
+.menu-cta {
+    background: linear-gradient(135deg, var(--dark-text), #1e293b);
+    color: white;
+    padding: 60px 40px;
+    border-radius: 14px;
+    text-align: center;
+    margin-top: 60px;
+}
+
+.menu-cta h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.menu-cta p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    font-style: italic;
+    opacity: 0.95;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: white;
+    padding: 15px 40px;
+    border-radius: 14px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: var(--shadow-md);
+}
+
+.cta-button:hover {
+    background-color: #1d4ed8;
+    transform: scale(1.05);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Contact info styling for CTA */
+.menu-cta .contact-info {
+    font-family: 'Arial', 'Helvetica', sans-serif;
+    margin-top: 20px;
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.04);
+    padding: 12px 22px;
+    border-radius: 10px;
+}
+.menu-cta .contact-info p {
+    margin: 6px 0;
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 1.2rem;
+    font-weight: 500;
+    letter-spacing: 0.2px;
+}
+.menu-cta .contact-info a {
+    color: #ffffff;
+    text-decoration: none;
+    border-bottom: 1px dotted rgba(255,255,255,0.25);
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: inherit;
+}
+.menu-cta .contact-info a:hover {
+    color: var(--gold-accent);
+    border-bottom-style: solid;
+}
+
+/* ===================================
+   RESPONSIVE DESIGN
+   =================================== */
+
+@media (max-width: 1024px) {
+    main {
+        width: 95%;
+    }
+
+    .menu-hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .menu-hero p {
+        font-size: 1.2rem;
+    }
+
+    .menu-intro {
+        padding: 40px;
+    }
+
+    .menu-intro h2 {
+        font-size: 2rem;
+    }
+
+    .menu-category {
+        padding: 30px;
+    }
+
+    .category-header {
+        gap: 20px;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .category-header img {
+        height: 250px;
+    }
+}
+
+@media (max-width: 768px) {
+    main {
+        width: 98%;
+        padding-bottom: 30px;
+    }
+
+    .menu-hero {
+        height: 350px;
+        margin: 30px 0;
+    }
+
+    .menu-hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .menu-hero p {
+        font-size: 1rem;
+    }
+
+    .menu-intro {
+        padding: 30px 20px;
+        margin-bottom: 40px;
+    }
+
+    .menu-intro h2 {
+        font-size: 1.6rem;
+    }
+
+    .menu-intro p {
+        font-size: 1rem;
+    }
+
+    .specials-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .special-card img {
+        height: 150px;
+    }
+
+    .special-card h4 {
+        font-size: 1.1rem;
+        padding: 15px 10px 5px;
+    }
+
+    .special-card .price {
+        padding: 5px 10px 15px;
+        font-size: 1.3rem;
+    }
+
+    .menu-category {
+        margin-bottom: 50px;
+        padding: 20px;
+    }
+
+    .category-header {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+
+    .category-header.reverse {
+        direction: ltr;
+    }
+
+    .category-header.reverse .header-content {
+        direction: ltr;
+    }
+
+    .category-header img {
+        height: 200px;
+        order: 1;
+    }
+
+    .header-content {
+        order: 2;
+    }
+
+    .header-content h3 {
+        font-size: 1.5rem;
+    }
+
+    .header-content p {
+        font-size: 1rem;
+    }
+
+    .menu-item h4 {
+        font-size: 1.1rem;
+    }
+
+    .menu-item .price {
+        font-size: 1.2rem;
+    }
+
+    .specials-header h3 {
+        font-size: 1.5rem;
+    }
+
+    .specials-header p {
+        font-size: 1rem;
+    }
+
+    .menu-cta {
+        padding: 40px 20px;
+    }
+
+    .menu-cta h2 {
+        font-size: 1.6rem;
+    }
+
+    .menu-cta p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 100%;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .menu-hero {
+        height: 280px;
+        margin: 20px 0;
+        border-radius: 10px;
+    }
+
+    .menu-hero h1 {
+        font-size: 1.4rem;
+    }
+
+    .menu-hero p {
+        font-size: 0.9rem;
+    }
+
+    .menu-intro {
+        padding: 20px 15px;
+        margin-bottom: 30px;
+        border-radius: 10px;
+    }
+
+    .menu-intro h2 {
+        font-size: 1.3rem;
+    }
+
+    .menu-intro p {
+        font-size: 0.9rem;
+    }
+
+    .specials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .special-card {
+        border-radius: 10px;
+    }
+
+    .special-card img {
+        height: 180px;
+    }
+
+    .special-card h4 {
+        font-size: 1rem;
+        padding: 12px 10px 3px;
+    }
+
+    .special-card .price {
+        padding: 3px 10px 12px;
+        font-size: 1.2rem;
+    }
+
+    .menu-category {
+        margin-bottom: 40px;
+        padding: 15px;
+        border-radius: 10px;
+    }
+
+    .category-header img {
+        height: 180px;
+        border-radius: 10px;
+    }
+
+    .header-content h3 {
+        font-size: 1.2rem;
+        margin-bottom: 5px;
+    }
+
+    .header-content p {
+        font-size: 0.9rem;
+    }
+
+    .menu-item h4 {
+        font-size: 0.95rem;
+    }
+
+    .item-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    .menu-item .price {
+        border-left: none;
+        border-top: 2px solid var(--accent-color);
+        padding-left: 0;
+        padding-top: 8px;
+        font-size: 1.1rem;
+    }
+
+    .specials-header h3 {
+        font-size: 1.2rem;
+    }
+
+    .specials-header p {
+        font-size: 0.9rem;
+    }
+
+    .menu-cta {
+        padding: 30px 15px;
+        border-radius: 10px;
+        margin-top: 40px;
+    }
+
+    .menu-cta h2 {
+        font-size: 1.3rem;
+        margin-bottom: 10px;
+    }
+
+    .menu-cta p {
+        font-size: 0.9rem;
+        margin-bottom: 15px;
+    }
+
+    .cta-button {
+        padding: 12px 30px;
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .menu-hero h1 {
+        font-size: 1.2rem;
+    }
+
+    .menu-hero p {
+        font-size: 0.8rem;
+    }
+
+    .menu-intro h2 {
+        font-size: 1.1rem;
+    }
+
+    .menu-intro p {
+        font-size: 0.85rem;
+    }
+
+    .header-content h3 {
+        font-size: 1rem;
+    }
+
+    .header-content p {
+        font-size: 0.8rem;
+    }
+
+    .menu-item h4 {
+        font-size: 0.9rem;
+    }
+
+    .menu-item .price {
+        font-size: 1rem;
+    }
+
+    .menu-cta h2 {
+        font-size: 1.1rem;
+    }
+
+    .menu-cta p {
+        font-size: 0.8rem;
+    }
+}
